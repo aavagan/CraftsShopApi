@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  crafts-shop-api:
+    image: ${DOCKER_USERNAME:-aavagan}/crafts-shop-api:${TAG:-latest}
+    container_name: crafts-shop-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8027:8027"  
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/crafts_shop.db
+    volumes:
+      - crafts-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8027/api/products"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  crafts-data:

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CraftsShopApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f914043f998bd41749d6bab435ba4397acfc0f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("CraftsShopApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CraftsShopApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
