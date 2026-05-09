@@ -1,0 +1,21 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.sqlite
+
+# Visual Studio
+.vs/
+.vscode/
+*.swp
+*.tmp
+
+# Docker
+*.pid
+*.log
+
+# User-specific files
+*.rsuser
+*.csproj.user
